@@ -1,0 +1,23 @@
+Sample Candidate B
+
+SUMMARY
+Engineering student interested in machine learning and data analysis. Comfortable with Python and the basics of statistics, and learning how models are trained and evaluated.
+
+SKILLS
+Python, NumPy, pandas, scikit-learn, Matplotlib, Jupyter notebooks, SQL basics, Git, Java, statistics, linear algebra
+
+PROJECTS
+Spam Message Classifier
+- Trained a Naive Bayes classification model on text messages with scikit-learn.
+- Cleaned the data, built bag-of-words features and measured accuracy, precision and recall on a test split.
+
+House Price Prediction
+- Explored a housing dataset with pandas and plotted features with Matplotlib.
+- Trained linear regression and decision tree models and compared their error on unseen data.
+
+Iris Flower Classifier
+- Implemented k-nearest neighbours from scratch in Python.
+- Wrote a short report on the results in a Jupyter notebook.
+
+INTERESTS
+Machine learning, data visualisation, natural language processing, algorithms

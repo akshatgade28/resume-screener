@@ -1,0 +1,18 @@
+Fictional role: Machine Learning Intern
+
+ABOUT THE ROLE
+We are looking for a machine learning intern to help our data team prepare datasets, train models and evaluate their results. You will work with engineers to turn experiments into clear reports.
+
+WHAT YOU WILL DO
+- Clean and explore datasets with Python, pandas and NumPy.
+- Train and evaluate classification and regression models with scikit-learn.
+- Measure accuracy, precision and recall and compare models fairly.
+- Plot results with Matplotlib and write short reports in Jupyter notebooks.
+- Use Git for version control.
+
+WHAT WE ARE LOOKING FOR
+- Good knowledge of Python and the basics of statistics and linear algebra.
+- Some experience with machine learning projects and scikit-learn.
+- Understanding of features, training and test data, and overfitting.
+- Familiarity with SQL, deep learning or PyTorch is a plus.
+- Clear communication and willingness to learn.

@@ -1,0 +1,24 @@
+Sample Candidate A
+
+SUMMARY
+Engineering student who enjoys building responsive web pages and small front-end projects. Comfortable with HTML, CSS and JavaScript, and currently learning React.
+
+SKILLS
+HTML, CSS, JavaScript, React, Git, GitHub, responsive design, Flexbox, CSS Grid, REST APIs, Java, Python basics
+
+PROJECTS
+Weather Dashboard
+- Built a responsive weather dashboard with React components and hooks.
+- Fetched data from a public REST API with fetch and showed loading and error states.
+- Deployed the page with GitHub Pages.
+
+To-Do List App
+- Wrote a to-do list in plain JavaScript with local storage.
+- Used Flexbox and CSS Grid so the layout works on mobile screens.
+
+Portfolio Website
+- Designed and built a personal portfolio page with semantic HTML and accessible forms.
+- Tested the layout in different browsers and fixed UI bugs.
+
+INTERESTS
+Front-end development, UI design, open source, debugging layouts

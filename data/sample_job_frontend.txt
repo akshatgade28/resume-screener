@@ -1,0 +1,19 @@
+Fictional role: Frontend Developer Intern
+
+ABOUT THE ROLE
+We are looking for a frontend developer intern to help build and improve the user interface of our web application. You will work with designers and developers to turn designs into responsive, accessible pages.
+
+WHAT YOU WILL DO
+- Build reusable UI components with React and JavaScript.
+- Write clean, semantic HTML and CSS for responsive layouts.
+- Fetch and display data from REST APIs.
+- Fix UI bugs and test pages in different browsers and on mobile.
+- Use Git and GitHub for version control and code reviews.
+
+WHAT WE ARE LOOKING FOR
+- Good knowledge of HTML, CSS and JavaScript.
+- Some experience with React components, hooks and state.
+- Understanding of responsive design, Flexbox and CSS Grid.
+- Basic knowledge of accessibility and performance.
+- Familiarity with TypeScript or testing tools is a plus.
+- Clear communication and willingness to learn.

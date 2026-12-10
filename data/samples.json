@@ -1,0 +1,27 @@
+{
+  "note": "Made-up sample texts for the demo page. Same content as the .txt files in this folder.",
+  "resumes": [
+    {
+      "id": "web",
+      "label": "Web resume",
+      "text": "Sample Candidate A\n\nSUMMARY\nEngineering student who enjoys building responsive web pages and small front-end projects. Comfortable with HTML, CSS and JavaScript, and currently learning React.\n\nSKILLS\nHTML, CSS, JavaScript, React, Git, GitHub, responsive design, Flexbox, CSS Grid, REST APIs, Java, Python basics\n\nPROJECTS\nWeather Dashboard\n- Built a responsive weather dashboard with React components and hooks.\n- Fetched data from a public REST API with fetch and showed loading and error states.\n- Deployed the page with GitHub Pages.\n\nTo-Do List App\n- Wrote a to-do list in plain JavaScript with local storage.\n- Used Flexbox and CSS Grid so the layout works on mobile screens.\n\nPortfolio Website\n- Designed and built a personal portfolio page with semantic HTML and accessible forms.\n- Tested the layout in different browsers and fixed UI bugs.\n\nINTERESTS\nFront-end development, UI design, open source, debugging layouts\n"
+    },
+    {
+      "id": "ml",
+      "label": "ML resume",
+      "text": "Sample Candidate B\n\nSUMMARY\nEngineering student interested in machine learning and data analysis. Comfortable with Python and the basics of statistics, and learning how models are trained and evaluated.\n\nSKILLS\nPython, NumPy, pandas, scikit-learn, Matplotlib, Jupyter notebooks, SQL basics, Git, Java, statistics, linear algebra\n\nPROJECTS\nSpam Message Classifier\n- Trained a Naive Bayes classification model on text messages with scikit-learn.\n- Cleaned the data, built bag-of-words features and measured accuracy, precision and recall on a test split.\n\nHouse Price Prediction\n- Explored a housing dataset with pandas and plotted features with Matplotlib.\n- Trained linear regression and decision tree models and compared their error on unseen data.\n\nIris Flower Classifier\n- Implemented k-nearest neighbours from scratch in Python.\n- Wrote a short report on the results in a Jupyter notebook.\n\nINTERESTS\nMachine learning, data visualisation, natural language processing, algorithms\n"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "frontend",
+      "label": "Frontend job",
+      "text": "Fictional role: Frontend Developer Intern\n\nABOUT THE ROLE\nWe are looking for a frontend developer intern to help build and improve the user interface of our web application. You will work with designers and developers to turn designs into responsive, accessible pages.\n\nWHAT YOU WILL DO\n- Build reusable UI components with React and JavaScript.\n- Write clean, semantic HTML and CSS for responsive layouts.\n- Fetch and display data from REST APIs.\n- Fix UI bugs and test pages in different browsers and on mobile.\n- Use Git and GitHub for version control and code reviews.\n\nWHAT WE ARE LOOKING FOR\n- Good knowledge of HTML, CSS and JavaScript.\n- Some experience with React components, hooks and state.\n- Understanding of responsive design, Flexbox and CSS Grid.\n- Basic knowledge of accessibility and performance.\n- Familiarity with TypeScript or testing tools is a plus.\n- Clear communication and willingness to learn.\n"
+    },
+    {
+      "id": "ml",
+      "label": "ML job",
+      "text": "Fictional role: Machine Learning Intern\n\nABOUT THE ROLE\nWe are looking for a machine learning intern to help our data team prepare datasets, train models and evaluate their results. You will work with engineers to turn experiments into clear reports.\n\nWHAT YOU WILL DO\n- Clean and explore datasets with Python, pandas and NumPy.\n- Train and evaluate classification and regression models with scikit-learn.\n- Measure accuracy, precision and recall and compare models fairly.\n- Plot results with Matplotlib and write short reports in Jupyter notebooks.\n- Use Git for version control.\n\nWHAT WE ARE LOOKING FOR\n- Good knowledge of Python and the basics of statistics and linear algebra.\n- Some experience with machine learning projects and scikit-learn.\n- Understanding of features, training and test data, and overfitting.\n- Familiarity with SQL, deep learning or PyTorch is a plus.\n- Clear communication and willingness to learn.\n"
+    }
+  ]
+}
